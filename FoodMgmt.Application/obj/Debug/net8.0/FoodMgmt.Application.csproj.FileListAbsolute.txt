@@ -1,0 +1,17 @@
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Application.deps.json
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Application.dll
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Application.pdb
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Domain.dll
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Infrastructure.dll
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Domain.pdb
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\bin\Debug\net8.0\FoodMgmt.Infrastructure.pdb
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.csproj.AssemblyReference.cache
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.AssemblyInfoInputs.cache
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.AssemblyInfo.cs
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.csproj.CoreCompileInputs.cache
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.B2A3428A.Up2Date
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.dll
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\refint\FoodMgmt.Application.dll
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\FoodMgmt.Application.pdb
+C:\Dot Net\Entity_Fremework\FoodMGMT\FoodMgmt.Application\obj\Debug\net8.0\ref\FoodMgmt.Application.dll
